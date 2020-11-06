@@ -25,6 +25,22 @@
     }`   
 
 
-## Methods provided with react-google-login
+## Facebook Response
+We need to create a app on developers.facebook.com and get a app id. \
+
+`object {
+    accessToken : ""
+    data_access_expiration_time : ""
+    email : ""
+    expiresIn : ""
+    graphDomain : ""
+    id : ""
+    name : ""
+ }`
+
+
+## LinkedIn Response
+
+
  
     
